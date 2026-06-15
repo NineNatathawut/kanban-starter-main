@@ -50,7 +50,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "package_scripts",
-      "community": 3,
+      "community": 4,
       "norm_label": "scripts"
     },
     {
@@ -60,7 +60,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "package_scripts_dev",
-      "community": 3,
+      "community": 4,
       "norm_label": "dev"
     },
     {
@@ -70,7 +70,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "package_scripts_test",
-      "community": 3,
+      "community": 4,
       "norm_label": "test"
     },
     {
@@ -100,7 +100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "server",
-      "community": 1,
+      "community": 2,
       "norm_label": "server.js"
     },
     {
@@ -110,7 +110,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "server_app",
-      "community": 1,
+      "community": 2,
       "norm_label": "app"
     },
     {
@@ -120,7 +120,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "server_cards",
-      "community": 2,
+      "community": 1,
       "norm_label": "cards"
     },
     {
@@ -130,7 +130,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "test_cards_test",
-      "community": 1,
+      "community": 2,
       "norm_label": "cards.test.js"
     },
     {
@@ -143,7 +143,7 @@
       "author": null,
       "contributor": null,
       "id": "readme_kanban_board",
-      "community": 1,
+      "community": 3,
       "norm_label": "kanban board description"
     },
     {
@@ -156,7 +156,7 @@
       "author": null,
       "contributor": null,
       "id": "readme_move_endpoint_missing",
-      "community": 1,
+      "community": 2,
       "norm_label": "missing patch move endpoint description"
     },
     {
@@ -169,7 +169,7 @@
       "author": null,
       "contributor": null,
       "id": "readme_session_deliverables",
-      "community": 4,
+      "community": 5,
       "norm_label": "session deliverables"
     },
     {
@@ -182,7 +182,7 @@
       "author": null,
       "contributor": null,
       "id": "public_index_html",
-      "community": 1,
+      "community": 3,
       "norm_label": "kanban board frontend"
     },
     {
@@ -195,7 +195,7 @@
       "author": null,
       "contributor": null,
       "id": "public_index_add_card",
-      "community": 2,
+      "community": 1,
       "norm_label": "addcard function"
     },
     {
@@ -208,7 +208,7 @@
       "author": null,
       "contributor": null,
       "id": "public_index_del",
-      "community": 2,
+      "community": 1,
       "norm_label": "del function"
     },
     {
@@ -221,7 +221,7 @@
       "author": null,
       "contributor": null,
       "id": "public_index_move",
-      "community": 2,
+      "community": 1,
       "norm_label": "move function"
     },
     {
@@ -234,8 +234,47 @@
       "author": null,
       "contributor": null,
       "id": "public_index_load",
-      "community": 2,
+      "community": 1,
       "norm_label": "load function"
+    },
+    {
+      "label": "Kanban Review Skill",
+      "file_type": "document",
+      "source_file": "skills/kanban-review/SKILL.md",
+      "source_location": "L1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_kanban_review",
+      "community": 3,
+      "norm_label": "kanban review skill"
+    },
+    {
+      "label": "PATCH Move Endpoint Requirements",
+      "file_type": "rationale",
+      "source_file": "skills/kanban-review/SKILL.md",
+      "source_location": "L17",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "skills_kanban_review_patch_move",
+      "community": 2,
+      "norm_label": "patch move endpoint requirements"
+    },
+    {
+      "label": "GEMINI.md Documentation",
+      "file_type": "document",
+      "source_file": "GEMINI.md",
+      "source_location": "L1",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "gemini_md",
+      "community": 3,
+      "norm_label": "gemini.md documentation"
     }
   ],
   "links": [
@@ -360,6 +399,16 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/kanban-review/SKILL.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "skills_kanban_review_patch_move",
+      "target": "server"
+    },
+    {
       "relation": "references",
       "confidence": "INFERRED",
       "confidence_score": 0.95,
@@ -410,6 +459,26 @@
       "target": "test_cards_test"
     },
     {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "skills/kanban-review/SKILL.md",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "skills_kanban_review_patch_move",
+      "target": "test_cards_test"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "GEMINI.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "gemini_md",
+      "target": "readme_kanban_board"
+    },
+    {
       "relation": "conceptually_related_to",
       "confidence": "INFERRED",
       "confidence_score": 0.85,
@@ -418,8 +487,18 @@
       "weight": 1.0,
       "source": "public_index_html",
       "target": "readme_kanban_board"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "skills/kanban-review/SKILL.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "skills_kanban_review",
+      "target": "readme_kanban_board"
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "85fb7c195d8e448c3c09856475c1114dad892bbb"
+  "built_at_commit": "f18435a136bc3d7cb10521f665b8e2f8930df602"
 }
