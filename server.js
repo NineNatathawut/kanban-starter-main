@@ -39,10 +39,21 @@ app.delete("/api/cards/:id", (req, res) => {
   res.status(204).send()
 })
 
-// PATCH /api/cards/:id/move  <-- NOT IMPLEMENTED (TDD lab target)
-// Students implement this in the S2 lab:
-//   body: { column: "todo" | "in-progress" | "done" }
-//   returns: updated card (200) or 404 if id not found
+// PATCH /api/cards/:id/move
+app.patch("/api/cards/:id/move", (req, res) => {
+  const id = parseInt(req.params.id)
+  const { column } = req.body
+
+  if (!column || !["todo", "in-progress", "done"].includes(column)) {
+    return res.status(400).json({ error: "valid column required" })
+  }
+
+  const card = cards.find(c => c.id === id)
+  if (!card) return res.status(404).json({ error: "not found" })
+
+  card.column = column
+  res.status(200).json(card)
+})
 
 app.listen(PORT, () => {
   console.log(`Kanban running at http://localhost:${PORT}`)
