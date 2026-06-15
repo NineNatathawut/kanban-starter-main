@@ -1,0 +1,27 @@
+{
+  "C:\\Users\\riffe\\Downloads\\kanban-starter-main\\kanban-starter-main\\package.json": {
+    "mtime": 1781504927.2198913,
+    "ast_hash": "26190a93d29779f9f9012e4b2600f195",
+    "semantic_hash": "26190a93d29779f9f9012e4b2600f195"
+  },
+  "C:\\Users\\riffe\\Downloads\\kanban-starter-main\\kanban-starter-main\\server.js": {
+    "mtime": 1781504927.2259243,
+    "ast_hash": "c986f3086eb4513de561bc93ce6c4962",
+    "semantic_hash": "c986f3086eb4513de561bc93ce6c4962"
+  },
+  "C:\\Users\\riffe\\Downloads\\kanban-starter-main\\kanban-starter-main\\test\\cards.test.js": {
+    "mtime": 1781504927.253013,
+    "ast_hash": "f6e4b70219157d95fddd41da20b339f9",
+    "semantic_hash": "f6e4b70219157d95fddd41da20b339f9"
+  },
+  "C:\\Users\\riffe\\Downloads\\kanban-starter-main\\kanban-starter-main\\README.md": {
+    "mtime": 1781504927.2128572,
+    "ast_hash": "5298d2e6dc5836030f623970975ee2ba",
+    "semantic_hash": "5298d2e6dc5836030f623970975ee2ba"
+  },
+  "C:\\Users\\riffe\\Downloads\\kanban-starter-main\\kanban-starter-main\\public\\index.html": {
+    "mtime": 1781504927.2419622,
+    "ast_hash": "afefc506cfece337656c2457fb184f37",
+    "semantic_hash": "afefc506cfece337656c2457fb184f37"
+  }
+}
